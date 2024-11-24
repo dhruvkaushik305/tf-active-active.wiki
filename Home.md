@@ -24,6 +24,6 @@ The **network** module is probably the biggest module which contains the sub mod
 
 The ***region*** module works to implement the idea of one AZ into one region, by duplicating an AZ, adding internet gateways, route tables, security groups and load balancers
 
-### `main.tf`
+## `main.tf`
 
 The `main.tf` file in the root of the folder multiplies one region into 2, adding route53 and attaching the load balancers based on the weight
